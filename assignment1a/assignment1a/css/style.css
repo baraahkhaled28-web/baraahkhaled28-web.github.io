@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  margin: 0;
+  padding: 20px 40px;
+  background-color: #ffffff;
+}
+
+h1 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.container {
+  display: flex;
+  gap: 25px; 
+}
+
+.section {
+  position: relative; 
+  flex: 1;
+  background-color: #d9d9d9;
+  border: 1px solid #000000;
+  padding: 40px 15px 15px 15px; 
+  color: #000000;
+}
+
+.section p {
+  margin: 0;
+}
+
+.section-title {
+  position: absolute;
+  top: -1px;
+  right: -1px;
+  border: 1px solid #000000;
+  padding: 5px 15px;
+  font-size: 20px; 
+  font-weight: bold;
+  color: #000000;
+}
+
+.chicken {
+  background-color: #f28b82;
+}
+
+.beef {
+  background-color: #cc0000;
+  color: #ffffff;
+}
+
+.sushi {
+  background-color: #f9cb9c;
+}
